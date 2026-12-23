@@ -1,0 +1,19 @@
+{
+  "name": "signalk-harmonie-grib-downloader",
+  "version": "0.3.1",
+  "description": "Downloads the newest HARMONIE KNMI GRIB and publishes it to Forecast Dataset Provider",
+  "main": "index.js",
+  "keywords": [
+    "signalk-node-server-plugin",
+    "signalk-category-weather"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "Apache-2.0",
+  "files": [
+    "index.js",
+    "convert.js",
+    "router.js"
+  ]
+}
